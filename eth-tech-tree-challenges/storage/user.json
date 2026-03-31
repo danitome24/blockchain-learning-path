@@ -1,0 +1,612 @@
+{
+  "address": "0xaa4C60b784E2b3E485035399bF1b1aBDeD66A60f",
+  "ens": "meketom.eth",
+  "installLocation": "/home/dtome/Workspace/danitome24/projects/bc-eth-tech-tree-challenges",
+  "challenges": [
+    {
+      "challengeName": "token-voting",
+      "status": "success",
+      "contractAddress": "0xb917ee8883ffe39cc1523555516223c55a9acfb3",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testDoubleVoting",
+          "gasUsed": 98592
+        },
+        {
+          "functionName": "testGetResultBeforeDeadline",
+          "gasUsed": 147013
+        },
+        {
+          "functionName": "testNoTokensToVote",
+          "gasUsed": 19802
+        },
+        {
+          "functionName": "testNotVotingCotractAddressCantCallRemoval",
+          "gasUsed": 157113
+        },
+        {
+          "functionName": "testTieVotingResult",
+          "gasUsed": 150336
+        },
+        {
+          "functionName": "testVoteAfterDeadline",
+          "gasUsed": 21282
+        },
+        {
+          "functionName": "testVoteRemovalOnTransfer",
+          "gasUsed": 92350
+        },
+        {
+          "functionName": "testVotingAgainst",
+          "gasUsed": 78964
+        },
+        {
+          "functionName": "testVotingFor",
+          "gasUsed": 98884
+        },
+        {
+          "functionName": "testVotingResultApproved",
+          "gasUsed": 147777
+        },
+        {
+          "functionName": "testVotingResultRejected",
+          "gasUsed": 150378
+        }
+      ],
+      "timestamp": "2025-01-08T20:44:37.264Z"
+    },
+    {
+      "challengeName": "dao-governance-proposals-and-voting",
+      "status": "success",
+      "contractAddress": "0xC4661377Cb0d15CE4349F16C1c08E237e7A71BEc",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testErrorDoubleVoting",
+          "gasUsed": 75722
+        },
+        {
+          "functionName": "testErrorNonMemberProposal",
+          "gasUsed": 18895
+        },
+        {
+          "functionName": "testErrorNonMemberVoting",
+          "gasUsed": 18573
+        },
+        {
+          "functionName": "testErrorSubmitProposalWhenOneAlreadyQueued",
+          "gasUsed": 139591
+        },
+        {
+          "functionName": "testErrorVoteAfterDeadline",
+          "gasUsed": 27759
+        },
+        {
+          "functionName": "testErrorVoteInProgress",
+          "gasUsed": 14780
+        },
+        {
+          "functionName": "testOnlyTokenCanRemoveVotes",
+          "gasUsed": 13200
+        },
+        {
+          "functionName": "testProposal",
+          "gasUsed": 140438
+        },
+        {
+          "functionName": "testProposalIDsAreUnique",
+          "gasUsed": 134997
+        },
+        {
+          "functionName": "testTieVotingResult",
+          "gasUsed": 190782
+        },
+        {
+          "functionName": "testVoterCanReVoteAfterTokenTransfer",
+          "gasUsed": 131616
+        },
+        {
+          "functionName": "testVotesRemovedOnTokenTransfer",
+          "gasUsed": 97064
+        },
+        {
+          "functionName": "testVotingAbstain",
+          "gasUsed": 271107
+        },
+        {
+          "functionName": "testVotingAgainst",
+          "gasUsed": 91434
+        },
+        {
+          "functionName": "testVotingFor",
+          "gasUsed": 111366
+        },
+        {
+          "functionName": "testVotingResultApproved",
+          "gasUsed": 155761
+        },
+        {
+          "functionName": "testVotingResultRejected",
+          "gasUsed": 163544
+        }
+      ],
+      "timestamp": "2025-01-14T22:37:54.346Z"
+    },
+    {
+      "challengeName": "moloch-rage-quit",
+      "status": "success",
+      "contractAddress": "0xa3828e7dbeab5db6acb4afee37b6928ba657f597",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testAddMember",
+          "gasUsed": 268550
+        },
+        {
+          "functionName": "testCreateProposalNonMember",
+          "gasUsed": 16201
+        },
+        {
+          "functionName": "testDeadlineNotReached",
+          "gasUsed": 183312
+        },
+        {
+          "functionName": "testInvalidProposalDeadline",
+          "gasUsed": 13698
+        },
+        {
+          "functionName": "testMemberCanOnlyVoteOnce",
+          "gasUsed": 229024
+        },
+        {
+          "functionName": "testMemberCanVote",
+          "gasUsed": 231101
+        },
+        {
+          "functionName": "testNonMembersCannotVote",
+          "gasUsed": 187604
+        },
+        {
+          "functionName": "testProposalAddressZero",
+          "gasUsed": 13497
+        },
+        {
+          "functionName": "testProposalAlreadyVotedEvent",
+          "gasUsed": 228980
+        },
+        {
+          "functionName": "testProposalCreation",
+          "gasUsed": 195125
+        },
+        {
+          "functionName": "testProposalExecution",
+          "gasUsed": 266996
+        },
+        {
+          "functionName": "testProposalExists",
+          "gasUsed": 12845
+        },
+        {
+          "functionName": "testProposalRejected",
+          "gasUsed": 186167
+        },
+        {
+          "functionName": "testRageQuit",
+          "gasUsed": 268597
+        },
+        {
+          "functionName": "testRageQuitNonMember",
+          "gasUsed": 13123
+        },
+        {
+          "functionName": "testRageQuitWithDifferentShareAmounts",
+          "gasUsed": 531466
+        }
+      ],
+      "timestamp": "2025-01-16T16:37:18.140Z"
+    },
+    {
+      "challengeName": "multisend",
+      "status": "success",
+      "contractAddress": "0x6D5cECf51F4FEB724E9352A63568B5F7542c41fb",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testArraysNotEqualLength",
+          "gasUsed": 111750
+        },
+        {
+          "functionName": "testNotEnoughETH",
+          "gasUsed": 51478
+        },
+        {
+          "functionName": "testNotEnoughTokens",
+          "gasUsed": 91508
+        },
+        {
+          "functionName": "testSendTokens",
+          "gasUsed": 226264
+        },
+        {
+          "functionName": "testSendTokensSameRecipients",
+          "gasUsed": 125884
+        },
+        {
+          "functionName": "testUnsuccessfulETHTransfer",
+          "gasUsed": 1040431017
+        }
+      ],
+      "timestamp": "2025-01-16T21:35:36.999Z"
+    },
+    {
+      "challengeName": "eth-streaming",
+      "status": "success",
+      "contractAddress": "0x385dF685fdFD8BC7d9164d9ef69455a4f40Ee0F4",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testContractCanReceiveEther",
+          "gasUsed": 17224
+        },
+        {
+          "functionName": "testInvalidAccountCannotWithdraw",
+          "gasUsed": 15145
+        },
+        {
+          "functionName": "testOnlyOwnerCanAddStream",
+          "gasUsed": 15326
+        },
+        {
+          "functionName": "testOwnerCanAddStream",
+          "gasUsed": 22489
+        },
+        {
+          "functionName": "testOwnerCanUpdateStream",
+          "gasUsed": 83315
+        },
+        {
+          "functionName": "testValidAccountCanWithdraw",
+          "gasUsed": 76420
+        },
+        {
+          "functionName": "testValidAccountCanWithdrawPartialAmountsOfUnlocked",
+          "gasUsed": 85629
+        },
+        {
+          "functionName": "testValidAccountExcessWithdrawalFails",
+          "gasUsed": 75654
+        },
+        {
+          "functionName": "testValidAccountPartialWithdrawals",
+          "gasUsed": 90838
+        },
+        {
+          "functionName": "testWithdrawCannotExceedBalance",
+          "gasUsed": 43005
+        }
+      ],
+      "timestamp": "2025-01-17T17:04:07.254Z"
+    },
+    {
+      "challengeName": "token-wrapper-weth",
+      "status": "success",
+      "contractAddress": "0xac8E009CE0E3dd5d4B3F97A62743AfAb0B2A8Bb5",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testApprove",
+          "gasUsed": 38573
+        },
+        {
+          "functionName": "testDeposit",
+          "gasUsed": 88330
+        },
+        {
+          "functionName": "testEmitApprovalEvent",
+          "gasUsed": 39143
+        },
+        {
+          "functionName": "testEmitTransferEvent",
+          "gasUsed": 97265
+        },
+        {
+          "functionName": "testEmitTransferEventOnTransferFrom",
+          "gasUsed": 111013
+        },
+        {
+          "functionName": "testFallback",
+          "gasUsed": 87932
+        },
+        {
+          "functionName": "testTotalSupply",
+          "gasUsed": 85996
+        },
+        {
+          "functionName": "testTransfer",
+          "gasUsed": 97853
+        },
+        {
+          "functionName": "testTransferFrom",
+          "gasUsed": 111504
+        },
+        {
+          "functionName": "testTransferFromAllowanceIsAdjusted",
+          "gasUsed": 113115
+        },
+        {
+          "functionName": "testTransferFromWithInsufficientAllowance",
+          "gasUsed": 121984
+        },
+        {
+          "functionName": "testTransferFromWithInsufficientBalance",
+          "gasUsed": 102849
+        },
+        {
+          "functionName": "testTransferFromWithMaxAllowance",
+          "gasUsed": 124311
+        },
+        {
+          "functionName": "testTransferFromWithoutAllowance",
+          "gasUsed": 98580
+        },
+        {
+          "functionName": "testTransferWithInsufficientBalance",
+          "gasUsed": 95879
+        },
+        {
+          "functionName": "testWithdraw",
+          "gasUsed": 98145
+        },
+        {
+          "functionName": "testWithdrawFailedToSendEther",
+          "gasUsed": 1040415004
+        },
+        {
+          "functionName": "testWithdrawInsufficientBalance",
+          "gasUsed": 92292
+        }
+      ],
+      "timestamp": "2025-01-18T21:04:10.924Z"
+    },
+    {
+      "challengeName": "rebasing-token",
+      "status": "success",
+      "contractAddress": "0x3B8e5377F1Ec049a224A036F9e423dF43Db149AD",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testAllowanceUnchangedAfterRebase",
+          "gasUsed": 54029
+        },
+        {
+          "functionName": "testApproveAndTransferFrom",
+          "gasUsed": 73445
+        },
+        {
+          "functionName": "testInitialSupply",
+          "gasUsed": 29109
+        },
+        {
+          "functionName": "testRebaseNegative",
+          "gasUsed": 39040
+        },
+        {
+          "functionName": "testRebaseNotOwner",
+          "gasUsed": 13090
+        },
+        {
+          "functionName": "testRebasePositive",
+          "gasUsed": 38868
+        },
+        {
+          "functionName": "testTransferAllTokens",
+          "gasUsed": 37910
+        },
+        {
+          "functionName": "testTransferFromAllTokens",
+          "gasUsed": 66289
+        }
+      ],
+      "timestamp": "2025-01-19T07:49:25.636Z"
+    },
+    {
+      "challengeName": "dead-mans-switch",
+      "status": "success",
+      "contractAddress": "0x539Bc179F9d90946e0Faf14492906CeE47381634",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testAddBeneficiary",
+          "gasUsed": 106068
+        },
+        {
+          "functionName": "testAddBeneficiaryTwice",
+          "gasUsed": 103802
+        },
+        {
+          "functionName": "testCheckIn",
+          "gasUsed": 61755
+        },
+        {
+          "functionName": "testContractCanHandleReceivedFundsWithUnknownCallData",
+          "gasUsed": 68645
+        },
+        {
+          "functionName": "testContractCanHandleReceivedFundsWithoutCallData",
+          "gasUsed": 68595
+        },
+        {
+          "functionName": "testDeposit",
+          "gasUsed": 67552
+        },
+        {
+          "functionName": "testEmitCheckInEventOnAddBeneficiary",
+          "gasUsed": 107669
+        },
+        {
+          "functionName": "testEmitCheckInEventOnCheckIn",
+          "gasUsed": 63657
+        },
+        {
+          "functionName": "testEmitCheckInEventOnDeposit",
+          "gasUsed": 96134
+        },
+        {
+          "functionName": "testEmitCheckInEventOnRemoveBeneficiary",
+          "gasUsed": 86300
+        },
+        {
+          "functionName": "testEmitCheckInEventOnSetCheckInInterval",
+          "gasUsed": 61411
+        },
+        {
+          "functionName": "testEmitCheckInEventOnWithdraw",
+          "gasUsed": 87525
+        },
+        {
+          "functionName": "testEmitDepositEvent",
+          "gasUsed": 67895
+        },
+        {
+          "functionName": "testEmitWithdrawalEvent",
+          "gasUsed": 85988
+        },
+        {
+          "functionName": "testRemoveBeneficiary",
+          "gasUsed": 86575
+        },
+        {
+          "functionName": "testRemoveBeneficiaryWhenBeneficiaryDoesntExist",
+          "gasUsed": 12830
+        },
+        {
+          "functionName": "testSetCheckInInterval",
+          "gasUsed": 59470
+        },
+        {
+          "functionName": "testSetCheckInIntervalWhenZero",
+          "gasUsed": 8441
+        },
+        {
+          "functionName": "testWithdraw",
+          "gasUsed": 87216
+        },
+        {
+          "functionName": "testWithdrawAsBeneficiary",
+          "gasUsed": 211271
+        },
+        {
+          "functionName": "testWithdrawAsBeneficiaryBeforeInterval",
+          "gasUsed": 169133
+        },
+        {
+          "functionName": "testWithdrawAsBeneficiaryPartialAmounts",
+          "gasUsed": 223834
+        },
+        {
+          "functionName": "testWithdrawAsBeneficiaryTransferFailed",
+          "gasUsed": 179918
+        },
+        {
+          "functionName": "testWithdrawAsNonBeneficiary",
+          "gasUsed": 99805
+        },
+        {
+          "functionName": "testWithdrawAsNonBeneficiaryBeforeInterval",
+          "gasUsed": 99745
+        },
+        {
+          "functionName": "testWithdrawInsufficientBalance",
+          "gasUsed": 72423
+        },
+        {
+          "functionName": "testWithdrawTransferFailed",
+          "gasUsed": 78205
+        },
+        {
+          "functionName": "testZeroAddress",
+          "gasUsed": 8654
+        }
+      ],
+      "timestamp": "2025-01-22T07:41:27.274Z"
+    },
+    {
+      "challengeName": "social-recovery",
+      "status": "success",
+      "contractAddress": "0x080B89C411CFB9dc0D4Aaef012cf8372aaC305Ca",
+      "network": "sepolia",
+      "gasReport": [
+        {
+          "functionName": "testAddGuardian",
+          "gasUsed": 43596
+        },
+        {
+          "functionName": "testAddSameGuardianTwice",
+          "gasUsed": 46726
+        },
+        {
+          "functionName": "testCallCanExecuteExternalTransactions",
+          "gasUsed": 205865
+        },
+        {
+          "functionName": "testCallCanForwardEth",
+          "gasUsed": 54617
+        },
+        {
+          "functionName": "testCallRevertsWithCorrectError",
+          "gasUsed": 11352
+        },
+        {
+          "functionName": "testCanHoldEth",
+          "gasUsed": 15179
+        },
+        {
+          "functionName": "testCanMoveHeldEth",
+          "gasUsed": 55656
+        },
+        {
+          "functionName": "testCanOnlySignalNewOwnerIfGuardian",
+          "gasUsed": 13281
+        },
+        {
+          "functionName": "testCanOnlySignalNewOwnerOnce",
+          "gasUsed": 98164
+        },
+        {
+          "functionName": "testCantAddGuardianIfNotOwner",
+          "gasUsed": 19642
+        },
+        {
+          "functionName": "testCantCallIfNotOwner",
+          "gasUsed": 16894
+        },
+        {
+          "functionName": "testCantRemoveGuardianIfNotOwner",
+          "gasUsed": 20346
+        },
+        {
+          "functionName": "testConstructorSetsGaurdians",
+          "gasUsed": 28801
+        },
+        {
+          "functionName": "testRemoveGuardian",
+          "gasUsed": 22470
+        },
+        {
+          "functionName": "testRemoveNonExistantGuardian",
+          "gasUsed": 16502
+        },
+        {
+          "functionName": "testSignalNewOwnerChangesOwnerOnceThresholdMet",
+          "gasUsed": 130920
+        },
+        {
+          "functionName": "testSignalNewOwnerChangesOwnerTwoTimes",
+          "gasUsed": 235221
+        }
+      ],
+      "timestamp": "2025-01-22T08:32:22.320Z"
+    }
+  ]
+}
